@@ -1,3 +1,5 @@
+import { UploadButton } from "@/components/upload-button";
+
 /**
  * Library page (main landing page after login)
  *
@@ -6,7 +8,10 @@
 export default function LibraryPage() {
   return (
     <div>
-      <h1 className="text-2xl font-semibold mb-2">Library</h1>
+      <div className="flex items-center justify-between mb-6">
+        <h1 className="text-2xl font-semibold">Library</h1>
+        <UploadButton />
+      </div>
       <p className="text-sm text-foreground/60">Your books will appear here.</p>
     </div>
   );
